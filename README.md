@@ -19,8 +19,8 @@ My goal is to build a solid foundation in JavaScript, practice problem solving, 
 
 ## Progress Checklist
 
-- [ ] 01 JavaScript Basics
-- [ ] 02 Functions
+- [x] 01 JavaScript Basics
+- [x] 02 Functions
 - [ ] 03 Arrays and Objects
 - [ ] 04 Loops and Logic
 - [ ] 05 Modern JavaScript
