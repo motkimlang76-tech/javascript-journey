@@ -16,21 +16,6 @@ My goal is to build a solid foundation in JavaScript, practice problem solving, 
 - DOM manipulation
 - APIs and asynchronous JavaScript
 - Frontend project structure
-
-## Progress Checklist
-
-- [x] 01 JavaScript Basics
-- [x] 02 Functions
-- [ ] 03 Arrays and Objects
-- [ ] 04 Loops and Logic
-- [ ] 05 Modern JavaScript
-- [ ] 06 DOM Manipulation
-- [ ] 07 API and Async JavaScript
-- [ ] Shopping Cart Project
-- [ ] Todo App Project
-- [ ] Weather App Project
-- [ ] GameHub Project
-
 ## Projects
 
 This repository will include small projects that help me apply what I learn:
